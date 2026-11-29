@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ENGLISH MASTER — Vision 1 Lesson 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#dff7f6;--bg2:#cfe3ff;--tx:#0d2a3a;--mut:#47687a;--gl:rgba(255,255,255,.55);--bd:rgba(255,255,255,.8);--ac:#0e9aa7;--ac2:#5b5bd6;--ok:#168a52;--no:#c23b3b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg1:#06232c;--bg2:#12204a;--tx:#e8f6f8;--mut:#9cc0c9;--gl:rgba(255,255,255,.09);--bd:rgba(255,255,255,.18);--ac:#3fd4dc;--ac2:#a69cff;--ok:#4fe39a;--no:#ff8a8a}}
+:root[data-theme=dark]{--bg1:#06232c;--bg2:#12204a;--tx:#e8f6f8;--mut:#9cc0c9;--gl:rgba(255,255,255,.09);--bd:rgba(255,255,255,.18);--ac:#3fd4dc;--ac2:#a69cff;--ok:#4fe39a;--no:#ff8a8a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,Inter,sans-serif;color:var(--tx);background:linear-gradient(135deg,var(--bg1),var(--bg2));min-height:100vh;line-height:1.9}
+.orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;z-index:-1;animation:fl 18s ease-in-out infinite alternate}
+.o1{width:44vmax;height:44vmax;background:#12c2cf;top:-12vmax;left:-10vmax}.o2{width:38vmax;height:38vmax;background:#7a6cf0;bottom:-10vmax;right:-8vmax;animation-delay:-6s}.o3{width:24vmax;height:24vmax;background:#fff;opacity:.3;top:40%;left:40%;animation-delay:-11s}
+@keyframes fl{to{transform:translate(8vmax,6vmax) scale(1.2) rotate(40deg)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}}
+.en{direction:ltr;unicode-bidi:isolate;font-family:Inter,sans-serif;display:inline-block;text-align:left}
+#app{display:flex;gap:16px;padding:14px;max-width:1250px;margin:auto}
+nav{width:230px;flex:none;position:sticky;top:14px;align-self:flex-start;max-height:calc(100vh - 28px);overflow:auto}
+.g{background:var(--gl);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--bd);border-radius:22px;padding:18px;box-shadow:0 10px 40px rgba(10,60,90,.12)}
+nav h1{font:800 1.05rem Inter;letter-spacing:.04em;margin:0 0 10px;direction:ltr;text-align:left;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav button{display:block;width:100%;text-align:right;background:none;border:0;color:var(--tx);font:inherit;padding:7px 12px;border-radius:12px;cursor:pointer}
+nav button:hover{background:var(--gl)}nav button.on{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff}nav .ck::after{content:" ✓";color:var(--ok)}nav .on.ck::after{color:#fff}
+main{flex:1;min-width:0}main>.g{margin-bottom:14px}
+h2{margin:.2em 0 .4em;font-size:1.5rem}h3{margin:.8em 0 .3em}
+.b{font:inherit;border:1px solid var(--bd);background:var(--gl);color:var(--tx);padding:7px 16px;border-radius:99px;cursor:pointer;margin:3px}
+.b:hover,.b:focus-visible{outline:2px solid var(--ac)}.p{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.grid>div{background:var(--gl);border:1px solid var(--bd);border-radius:16px;padding:10px;text-align:center}
+table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid var(--bd);padding:6px 10px;text-align:center}th{background:var(--gl)}
+.t{border-inline-start:4px solid var(--ac);padding:4px 12px;margin:8px 0;background:var(--gl);border-radius:10px}.sup{border-color:var(--ac2)}.sup::before{content:"دانش تکمیلی (خارج از کتاب): ";font-weight:800;color:var(--ac2)}
+.bar{height:10px;border-radius:9px;background:var(--gl);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .6s}
+.fc{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.6rem;cursor:pointer;text-align:center}
+.ok{color:var(--ok)}.no{color:var(--no)}.opt{display:block;width:100%;text-align:left;direction:ltr}.opt.c{border-color:var(--ok);background:rgba(30,180,100,.2)}.opt.w{border-color:var(--no);background:rgba(220,60,60,.2)}
+.s{cursor:pointer;border-radius:6px;padding:0 2px}.s:hover{background:rgba(14,154,167,.2)}.fa{display:block;color:var(--mut);font-size:.92rem}.bl{filter:blur(6px);cursor:pointer}
+.msg{padding:8px 14px;border-radius:16px;margin:6px 0;max-width:85%}.me{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;margin-inline-start:auto}.bt{background:var(--gl);border:1px solid var(--bd)}
+input,select{font:inherit;color:var(--tx);background:var(--gl);border:1px solid var(--bd);border-radius:12px;padding:7px 12px;max-width:100%}
+.qn{position:sticky;top:0;z-index:5}.qn button{min-width:34px;padding:2px 6px}.qn .d{background:var(--ac);color:#fff}
+@media(max-width:800px){#app{flex-direction:column}nav{width:100%;position:static;max-height:none;display:flex;overflow-x:auto;gap:4px}nav h1{display:none}nav button{white-space:nowrap;width:auto}}
+footer{display:flex;justify-content:center;padding:6px 14px 26px}footer span{direction:ltr;font:600 .95rem Inter,sans-serif;letter-spacing:.16em;padding:10px 30px;border-radius:99px;color:var(--tx);background:var(--gl);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--bd);box-shadow:0 6px 28px rgba(10,60,90,.12),inset 0 1px 0 rgba(255,255,255,.35);transition:box-shadow .4s,transform .4s,border-color .4s}footer span:hover{transform:translateY(-2px);border-color:var(--ac);box-shadow:0 0 26px var(--ac),0 0 60px rgba(122,108,240,.35),inset 0 1px 0 rgba(255,255,255,.5)}@media(max-width:800px){footer{padding-bottom:20px}footer span{font-size:.85rem;letter-spacing:.12em;padding:9px 24px}}@media(prefers-reduced-motion:reduce){footer span{transition:none}}
+</style></head><body><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div id="app"><nav class="g" id="nv"><h1>ENGLISH MASTER</h1></nav><main id="m"></main></div>
+<footer><span>Made by KIYAN</span></footer>
+<script>
+const $=i=>document.getElementById(i),E=t=>`<span class=en>${t}</span>`;
+let S={done:{},ok:[],hard:[],sc:{},ex:0,chat:0};try{S=Object.assign(S,JSON.parse(localStorage.getItem('em1')||'{}'))}catch(e){}
+const sv=()=>{try{localStorage.setItem('em1',JSON.stringify(S))}catch(e){}};
+const say=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){}};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const NAV=[['home','داشبورد'],['nature','۱. طبیعت و حیوانات'],['conv','۲. مکالمه'],['vocab','۳. لغات و فلش‌کارت'],['read','۴. متن و درک مطلب'],['will','۵. Will'],['going','۶. Be going to'],['speak','۷. صحبت درباره برنامه'],['into','۸. تلفظ'],['noun','۹. Nouns'],['prac','۱۰. تمرین'],['exam','۱۱. آزمون نهایی'],['chat','۱۲. معلم هوشمند']];
+const sp=t=>`<button class=b data-say="${t.replace(/"/g,'&quot;')}" aria-label="listen">🔊</button>`;
+const dn=k=>`<p><button class="b p" data-done="${k}">${S.done[k]?'✓ تکمیل شد':'این بخش را تکمیل کردم'}</button></p>`;
+/* DATA */
+const V=`endangered|در معرض خطر انقراض|It is an endangered animal.
+alive|زنده|I heard around 70 of them are alive.
+increase|افزایش یافتن|The number will increase.
+hear|شنیدن|I heard around 70 of them are alive.
+protect|محافظت کردن|We are going to protect their homes.
+for example|برای مثال|For example, we are going to protect their homes.
+Earth|زمین|We live on Earth.
+tiger|ببر|A tiger is a wild animal.
+wild|وحشی|A tiger is a wild animal.
+forest|جنگل|I went to Golestan Forest last year.
+destroying|نابود کردن|They are destroying the jungle.
+jungle|جنگل انبوه|They are destroying the jungle.
+died out|منقرض شد|The Persian lion died out about 75 years ago.
+pay attention|توجه کردن|Pay attention! Don't swim here.
+natural|طبیعی|Tooran is the natural home of the Persian zebra.
+home|خانه / زیستگاه|Tooran is the natural home of the Persian zebra.
+plain|دشت|Moghan Plain is a nice place in the north-west of Iran.
+hope|امید / امید داشتن|They hope to save the injured animal.
+save|نجات دادن|They hope to save the injured animal.
+injured|زخمی|They hope to save the injured animal.
+a few|تعداد کمی (= not many)|There are a few Iranian cheetahs.
+human|انسان (= a person)|All humans must take care of nature.
+instead|به جای آن|There's no coffee. Would you like a cup of tea instead?
+future|آینده (= the time after now)|Everyone needs to plan for the future.
+take care of|مراقبت کردن از|…teach people how to take more care of them.
+cut down|بریدن (درخت)|They cut down trees and destroy lakes.
+wildlife|حیات وحش|Students learn about saving wildlife.
+hunter|شکارچی|Some hunters don't go hunting anymore.`.split('\n').map(l=>l.split('|'));
+const AN=[['goat','بز'],['wolf','گرگ'],['panda','پاندا'],['elephant','فیل'],['whale','نهنگ'],['cat','گربه'],['leopard','پلنگ'],['duck','اردک'],['tiger','ببر'],['cheetah','یوزپلنگ'],['Persian zebra','گورخر ایرانی'],['Persian lion','شیر ایرانی'],['gazelle','آهو']];
+V.push(...AN.map(a=>[a[0],a[1],'a '+a[0]+' (ص ۱۸ و ۲۰ تا ۲۳)']));
+V.push(...`farmer|کشاورز|noun: person (ص ۳۴)
+my brother|برادر من|noun: person (ص ۳۴)
+Maryam|مریم|noun: person (ص ۳۴)
+cow|گاو|noun: animal (ص ۳۴)
+school|مدرسه|noun: place (ص ۳۴)
+cinema|سینما|noun: place (ص ۳۴)
+sea|دریا|noun: place (ص ۳۴)
+park|پارک|noun: place (ص ۳۴)
+computer|رایانه|noun: thing (ص ۳۵)
+apple|سیب|noun: thing (ص ۳۵)
+car|ماشین|noun: thing (ص ۳۵)
+book|کتاب|noun: thing (ص ۳۵)
+pain|درد|noun: idea (ص ۳۵)
+attention|توجه|noun: idea (ص ۳۵)
+danger|خطر|noun: idea (ص ۳۵)
+love of country|وطن‌دوستی|noun: idea (ص ۳۵)
+putting out the fire|خاموش کردن آتش|Get Ready (ص ۱۷)
+hurting the animal|آسیب زدن به حیوان|Get Ready (ص ۱۷)
+cutting down the trees|بریدن درختان|Get Ready (ص ۱۷)
+helping the injured animal|کمک به حیوان زخمی|Get Ready (ص ۱۷)
+tourist|گردشگر|Alfredo is an Italian tourist. (ص ۲۶)
+museum|موزه|Museum of Nature and Wildlife (ص ۱۹)
+zookeeper|نگهبان باغ‌وحش|I am a zookeeper. (ص ۳۳)
+zoo|باغ‌وحش|He works in a zoo. (ص ۳۲)
+giraffe|زرافه|…animals like birds and giraffes. (ص ۳۳)
+visitor|بازدیدکننده|The visitors are going to love them. (ص ۳۳)
+laptop|لپ‌تاپ|Dr. James will buy a new laptop. (ص ۳۲)
+hunt|شکار کردن|hunt, hurt animals (ص ۳۱)`.split('\n').map(l=>l.split('|')));
+const CV=[['Maryam','Excuse me, what is it? Is it a leopard?','ببخشید، این چیست؟ پلنگ است؟','Is it …? سؤال بله/خیر با is'],['Mr. Razavi','No, it is a cheetah.','نه، یوزپلنگ است.','a قبل از cheetah (صدای ساکن)'],['Maryam','Oh, a cheetah?','اوه، یوزپلنگ؟','تکرار با لحن سؤالی'],['Mr. Razavi','Yeah, an Iranian cheetah. It is an endangered animal.','بله، یوزپلنگ ایرانی. حیوانی در معرض انقراض است.','an قبل از صدای مصوت'],['Maryam','I know. I heard around 70 of them are alive. Yes?','می‌دانم. شنیدم حدود ۷۰ تا از آن‌ها زنده‌اند. درست است؟','heard گذشتهٔ hear'],['Mr. Razavi','Right, but the number will increase.','درست است، اما تعدادشان افزایش خواهد یافت.','will + فعل ساده'],['Maryam','Really?! How?','واقعاً؟! چطور؟',''],['Mr. Razavi','Well, we have some plans. For example, we are going to protect their homes, to make movies about their life, and to teach people how to take more care of them.','خب، چند برنامه داریم. مثلاً می‌خواهیم از زیستگاهشان محافظت کنیم، دربارهٔ زندگی‌شان فیلم بسازیم و به مردم یاد بدهیم چگونه بیشتر از آن‌ها مراقبت کنند.','are going to + فعل ساده؛ for example = برای مثال']];
+const RD=[['Today, there are some endangered animals on Earth.','امروزه چند حیوان در معرض خطر انقراض روی زمین هستند.'],['It means that we can find only a few of them around us.','یعنی فقط تعداد کمی از آن‌ها را در اطرافمان می‌توان یافت.'],['Some examples are whales, pandas, tigers and Asian elephants.','نمونه‌ها: نهنگ‌ها، پانداها، ببرها و فیل‌های آسیایی.'],0,['Humans destroy the natural homes of the animals in the forests, lakes, and plains.','انسان‌ها زیستگاه طبیعی حیوانات را در جنگل‌ها، دریاچه‌ها و دشت‌ها نابود می‌کنند.'],['When the number of people on Earth increases, they need more places for living.','وقتی جمعیت زمین زیاد می‌شود، جای بیشتری برای زندگی لازم دارند.'],['They cut down trees and destroy lakes.','درختان را می‌برند و دریاچه‌ها را نابود می‌کنند.'],['They make homes and roads instead.','به جای آن خانه و جاده می‌سازند.'],["Then the animals won't have a place to live.",'آن‌وقت حیوانات جایی برای زندگی نخواهند داشت.'],['They will die out.','منقرض خواهند شد. (will + فعل ساده)'],0,['The Iranian cheetah is among these animals.','یوزپلنگ ایرانی از جمله این حیوانات است.'],['This wild animal lives only in the plains of Iran.','این حیوان وحشی فقط در دشت‌های ایران زندگی می‌کند.'],['Now there are only a few Iranian cheetahs alive.','اکنون فقط تعداد کمی یوزپلنگ ایرانی زنده است.'],['If people take care of them, there is hope for this beautiful animal to live.','اگر مردم از آن‌ها مراقبت کنند، امیدی هست که این حیوان زیبا زنده بماند.'],0,["Recently, families pay more attention to nature, students learn about saving wildlife, and some hunters don't go hunting anymore.",'اخیراً خانواده‌ها بیشتر به طبیعت توجه می‌کنند، دانش‌آموزان دربارهٔ حفظ حیات وحش یاد می‌گیرند و بعضی شکارچیان دیگر شکار نمی‌روند.'],['In this way, the number of cheetahs is going to increase in the future.','به این ترتیب، شمار یوزپلنگ‌ها در آینده بیشتر خواهد شد. (is going to)']];
+/* گزینهٔ اول همیشه درست است و هنگام نمایش بُر می‌خورد */
+const QB=`v|معنی endangered چیست؟|در معرض خطر انقراض;زنده;زخمی|endangered = در معرض خطر انقراض.
+v|The Persian lion ___ about 75 years ago.|died out;hoped;increased|died out = منقرض شد.
+v|"a few" means ...|not many;a person;the time after now|a few = تعداد کمی.
+v|We live on ___.|Earth;plain;future|Earth = زمین.
+v|معنی injured|زخمی;دشت;طبیعی|injured = زخمی.
+v|"Pay attention!" یعنی|توجه کن!;نجات بده;زنده|pay attention = توجه کردن.
+v|There's no coffee. Would you like tea ___?|instead;human;alive|instead = به جای آن.
+w|Tomorrow I ___ to Africa.|will travel;travel will;will travels|بعد از will فعل ساده می‌آید.
+w|The children ___ in the yard.|will not play;not will play;will not plays|ساختار منفی: will not + فعل ساده.
+w|Short form of "will not":|won't;willn't;don't|will not = won't.
+w|___ Reza have an exam on Monday?|Will;Is;Does|در سؤال، Will اول جمله می‌آید.
+w|___ will the tourists visit Shiraz? (زمان)|When;Who;Where|When = چه زمانی.
+w|Next month, he and his wife ___ to Iran.|will travel;travels;travel|Next month نشانهٔ آینده است.
+g|They ___ going to buy a house soon.|are;is;am|They + are.
+g|Reza ___ not going to watch TV tonight.|is;are;am|Reza = he → is.
+g|Look at the sky! It's going to ___.|rain;rains;raining|بعد از going to فعل ساده.
+g|I ___ going to play tomorrow.|am;is;are|I + am.
+n|Which noun is an IDEA?|danger;cinema;farmer|danger (خطر) یک مفهوم است.
+n|Which noun is a PLACE?|cinema;apple;pain|cinema مکان است.
+n|Which noun is a THING?|computer;sea;attention|computer شیء است.
+p|Plural of child:|children;childs;childes|child → children (بی‌قاعده).
+p|Plural of wolf:|wolves;wolfs;wolfes|wolf → wolves.
+p|Which plural is WRONG?|mans;women;lakes|man → men.
+p|Plural of box:|boxes;boxs;boxen|box → boxes.
+c|Which is a PROPER noun?|Avicenna;boy;tree|اسم خاص حرف اول بزرگ دارد.
+c|Which is a COMMON noun?|bear;Damavand;Milad Tower|bear اسم عام است.
+c|Choose: ___ is a pilot. Amin ...|Askari;askari;ASkari|نام خانوادگی اسم خاص است.
+c|Choose: He lives in ___.|Mashhad;mashhad;MASHHAD|نام شهر اسم خاص است.
+m|I saw ___ elephant.|an;a;these|elephant با مصوت شروع می‌شود → an.
+m|___ chairs are new. (نزدیک)|These;This;That|chairs جمع و نزدیک → These.
+m|Those ___ are tall.|men;man;mouse|Those + اسم جمع.
+m|We love ___ town.|our;his;its|ضمیر ملکی we → our.
+m|___ tiger is big. (دور)|That;This;These|مفرد و دور → That.
+r|Which is NOT an endangered animal? (p.23)|horse;panda;cheetah|در متن panda و cheetah آمده‌اند.
+r|Natural home of the Iranian cheetah? (p.23)|plain;forest;mountain|"lives only in the plains of Iran".
+r|Which place is NOT a natural home of wild animals?|park;lake;jungle|park طبیعی نیست.
+r|True/False: Families are interested in protecting nature.|True;False|"families pay more attention to nature".
+r|True/False: In the past, many hunters paid attention to wildlife.|False;True|متن می‌گوید «اخیراً» برخی شکارچیان دیگر شکار نمی‌روند؛ پاسخ کتاب False.
+r|If we take care of Iranian cheetahs, ...|they will live in the future.;it means that it is an endangered animal.;some hunters go hunting.|پاسخ ۲ در بخش C: d.
+r|People need more places for living, ...|when their number increases.;they will live in the future.;some hunters go hunting.|پاسخ ۳ در بخش C: a.
+v|معنی forest|جنگل;دشت;زمین|forest = جنگل (ص ۲۰).|e
+v|«دشت» به انگلیسی؟|plain;forest;jungle|plain = دشت؛ Moghan Plain (ص ۲۱).|e
+v|«آینده» به انگلیسی؟|future;hope;instead|future = آینده (ص ۲۱).|e
+v|معنی hope|امید;آینده;دشت|hope = امید (ص ۲۱).|e
+v|"for example" یعنی|برای مثال;به جای آن;تعداد کمی|for example = برای مثال (ص ۱۹).|e
+v|"human" means ...|a person;an animal;a place|ص ۲۱: human: a person.|m
+v|They hope to ___ the injured animal. (نجات دادن)|save;hear;destroy|save = نجات دادن (ص ۲۱).|m
+v|They are ___ the jungle. (نابود می‌کنند)|destroying;protecting;hearing|destroying = نابود کردن (ص ۲۰).|m
+v|Tooran is the ___ home of the Persian zebra.|natural;alive;injured|natural = طبیعی (ص ۲۱).|m
+v|ord|A tiger is a wild animal.|ترتیب: A + اسم + is + a + صفت + اسم (ص ۲۰).|e
+v|ord|We live on Earth.|فاعل + فعل + قید مکان (ص ۲۰).|e
+v|mt|endangered=در معرض خطر انقراض;alive=زنده;increase=افزایش یافتن;protect=محافظت کردن|لغات Word Bank ص ۱۹.|m
+v|mt|forest=جنگل;plain=دشت;tiger=ببر;future=آینده|لغات ص ۲۰ و ۲۱.|e
+v|ترجمهٔ "Everyone needs to plan for the future."|همه باید برای آینده برنامه‌ریزی کنند.;همه آینده را دوست دارند.;همه به آینده می‌روند.|جملهٔ مثال future در ص ۲۱.|h
+v|ترجمه به انگلیسی: «ببر یک حیوان وحشی است.»|A tiger is a wild animal.;A tiger is a wild animals.;Tiger wild is animal.|ص ۲۰: a + اسم مفرد.|m
+v|There are ___ Iranian cheetahs. (not many)|a few;instead;future|a few: not many (ص ۲۱).|h
+w|ord|Alice and Kate will go to the library tomorrow.|فاعل + will + فعل ساده + ادامه (ص ۲۵).|m
+w|ord|Will our family buy a new car next year?|در سؤال Will اول جمله می‌آید (ص ۲۵).|h
+w|Correct: "Ted will flies to Australia."|Ted will fly to Australia.;Ted wills fly to Australia.;Ted will flying to Australia.|بعد از will فعل ساده می‌آید (ص ۲۵).|m
+w|Correct: "I will not to be here tomorrow."|I won't be here tomorrow.;I won't to be here tomorrow.;I not will be here tomorrow.|منفی: will not = won't + فعل ساده (ص ۲۵).|h
+w|ترجمه به انگلیسی: «من از طبیعت محافظت خواهم کرد.»|I will save nature.;I save will nature.;I will saves nature.|ساختار مثبت ص ۲۵.|e
+w|Make a question: "Reza will have an exam on Monday."|Will Reza have an exam on Monday?;Reza will have an exam on Monday?;Does Reza will have an exam on Monday?|ص ۲۵.|m
+w|___ will the tourists do next summer? (چه کاری)|What;Who;Where|ص ۲۷: What ... do.|m
+w|___ will visit Shiraz next summer? (چه کسی)|Who;When;What|ص ۲۷: Who خودش فاعل است.|m
+w|"Will you go to the mountain?" Yes, ...|I will.;I do.;I am.|پاسخ کوتاه با will.|e
+w|Negative: "They will destroy nature."|They won't destroy nature.;They don't will destroy nature.;They won't destroys nature.|ص ۲۵.|e
+w|ترجمهٔ "I won't be here tomorrow."|من فردا اینجا نخواهم بود.;من دیروز اینجا نبودم.;من فردا اینجا هستم.|ص ۲۵.|m
+w|Hopefully, we ___ lose any plants and animals.|won't;don't will;willn't|متن ص ۲۴.|m
+g|ord|Reza is not going to watch TV tonight.|am/is/are + not + going to + فعل ساده (ص ۲۹).|m
+g|ord|We are not going to destroy nature.|ص ۲۹.|m
+g|Correct: "She going to read some poems."|She is going to read some poems.;She are going to read some poems.;She going read some poems.|am/is/are لازم است (ص ۲۹).|m
+g|Correct: "They are going to buys a house."|They are going to buy a house.;They are going to buying a house.;They going to buy a house.|بعد از going to فعل ساده (ص ۲۹).|m
+g|Alice is free tonight. She ___ going to read some poems.|is;are;am|She + is (ص ۲۹).|e
+g|We ___ not going to destroy nature.|are;is;am|We + are (ص ۲۹).|e
+g|ترجمه به انگلیسی: «نگاه کن! می‌خواهد باران ببارد.»|Look at the sky! It's going to rain.;Look at the sky! It going rain.;Look the sky! It will to rain.|مثال ص ۲۹.|h
+g|Short form of "It is going to rain":|It's going to rain.;Its going to rain.;It are going to rain.|ص ۲۹: It's going to rain.|h
+g|"What are you going to do this weekend?" best answer:|I am going to go to Golestan Forest.;I going to Golestan Forest.;I will going to Golestan Forest.|ص ۳۰.|m
+g|Negative: "Reza is going to watch TV."|Reza is not going to watch TV.;Reza not is going to watch TV.;Reza is going not to watch TV.|ص ۲۹.|h
+n|"love of country" is a(n) ...|idea;thing;place|ص ۳۵: Idea.|m
+n|A "cow" is a ...|animal;place;idea|ص ۳۴.|e
+n|Which is NOT a place?|apple;school;cinema|apple شیء است؛ school و cinema مکان‌اند (ص ۳۴–۳۵).|e
+n|Which is an idea?|attention;computer;sea|ص ۳۵: pain, attention, danger.|m
+n|Which is a person?|Maryam;sea;book|ص ۳۴.|e
+n|Which group has only THINGS?|computer, apple, car;school, cinema, sea;pain, danger, attention|ص ۳۵.|m
+n|mt|farmer=person;cow=animal;cinema=place;car=thing;danger=idea|ص ۳۴ و ۳۵.|m
+n|"I saw two wolves in the zoo." Nouns:|wolves, zoo;saw, two;I, in|wolves و zoo اسم‌اند (ص ۳۹ D).|h
+n|"The weather is beautiful in the spring." Nouns:|weather, spring;is, beautiful;the, in|ص ۳۹ D.|h
+p|Plural of book|books;bookes;bookss|ص ۳۷: فقط s.|e
+p|Plural of life|lives;lifes;lifs|ص ۳۷: life → lives.|m
+p|Plural of foot|feet;foots;feets|ص ۳۷: foot → feet.|m
+p|Plural of woman|women;womans;womens|ص ۳۷.|m
+p|Plural of man|men;mans;manes|ص ۳۷.|e
+p|Plural of lake|lakes;lakees;lake|ص ۳۷: lake → lakes.|e
+p|mt|man=men;woman=women;foot=feet;child=children|ص ۳۷ (بی‌قاعده).|m
+p|Singular of "wolves":|wolf;wolve;wolfe|ص ۳۷.|h
+p|I saw an old ___ and two young ___.|man / women;men / woman;man / womans|ص ۳۷ B.|h
+p|ord|He has four children.|ص ۳۷ B.|m
+p|Correct: "Frank has four childs."|Frank has four children.;Frank has four childrens.;Frank have four child.|child بی‌قاعده است.|m
+c|Which is a COMMON noun?|tree;Avicenna;Damavand|ص ۳۸.|e
+c|Choose: (Iran / iran)'s mountains|Iran;iran;IRAN|نام کشور اسم خاص است (ص ۳۸).|e
+c|The ___ Gulf is a very important sea.|Persian;persian;PERSIAN|ص ۳۸ C.|m
+c|Which is a PROPER noun?|Damavand;mountain;bear|ص ۳۸.|m
+c|Which is a PROPER noun?|Milad Tower;tower;tree|ص ۳۸.|e
+c|You can see beautiful sea animals such as ___.|dolphins;Dolphins;DOLPHINS|dolphins اسم عام است (ص ۳۸ C).|m
+c|mt|boy=common;Avicenna=proper;tree=common;Damavand=proper|ص ۳۸.|m
+c|He lives with his ___ and his son.|wife;Wife;WIFE|wife اسم عام است (ص ۳۸ C).|m
+c|چرا Mashhad با M بزرگ نوشته می‌شود؟|نام مشخص یک شهر است؛ اسم خاص;اسم عام است;چون وسط جمله است|اسم خاص حرف اول بزرگ دارد (ص ۳۸).|m
+m|___ ear is big.|An;A;These|ص ۳۹: an ear.|e
+m|___ hunter is here.|A;An;These|ص ۳۹: a hunter.|e
+m|___ children are my friends. (نزدیک)|These;This;Those|ص ۳۹: these children.|m
+m|___ mice are small. (دور)|Those;That;These|ص ۳۹: those mice.|m
+m|___ is a low mountain, but those mountains are high.|This;These;An|ص ۳۹ D.|m
+m|___ door (نزدیک)|this;that;those|ص ۳۹: this door.|e
+m|"his goat" یعنی|بز او (مرد);بز او (زن);بز آن‌ها|ص ۳۹: his = مال او (مذکر).|e
+m|___ friends are kind. (I)|My;His;Our|ص ۳۹: my friends.|e
+m|___ towns are beautiful. (they)|Their;Our;His|ص ۳۹: their towns.|m
+m|mt|a=a hunter;an=an ear;this=this door;those=those mice|ص ۳۹.|m
+r|Endangered animals means we can find ___ of them.|only a few;many;none|ص ۲۲.|e
+r|An example of endangered animals in the text:|whales;cats;ducks|ص ۲۲: whales, pandas, tigers, Asian elephants.|e
+r|The Iranian cheetah lives ...|only in the plains of Iran;in forests;in lakes|ص ۲۲.|e
+r|People cut down trees because they need ___.|more places for living;more animals;more cheetahs|ص ۲۲، بند ۲.|m
+r|Then the animals won't have a place to live. They will ___.|die out;increase;hunt|ص ۲۲.|m
+r|Which gives hope in the text?|Students learn about saving wildlife.;More roads are built.;More lakes are destroyed.|ص ۲۲، بند ۴.|m
+r|True/False: The Iranian cheetah lives in many countries.|False;True|متن: only in the plains of Iran.|m
+r|ord|The number of cheetahs is going to increase.|is going to + فعل ساده (ص ۲۲).|m
+r|How many Iranian cheetahs are alive (conversation)?|Around 70;Around 700;Around 7|ص ۱۹.|e
+r|Where are Maryam and Mr. Razavi talking?|In the Museum of Nature and Wildlife;In a zoo;In a school|ص ۱۹.|e
+r|Mr. Razavi says they are going to ...|protect their homes;hunt them;cut down trees|ص ۱۹.|m`.split('\n').map(l=>{let[t,q,o,e,lv]=l.split('|');lv=lv||'m';if(q=='ord')return{t,k:'ord',q:'Put the words in order:',s:o,o:[o],e,lv};if(q=='mt')return{t,k:'mt',q:'Match:',p:o.split(';').map(x=>x.split('=')),o:[o],e,lv};return{t,q,o:o.split(';'),e,lv}});
+const TN={v:'لغات',w:'Will',g:'Be going to',n:'Noun',p:'مفرد/جمع',c:'عام/خاص',m:'Noun markers',r:'درک مطلب'};
+const GR=`GRAMMAR IN THE BOOK. WILL (pp.24-28): affirmative Subject+will+base verb (I will save nature; Alice and Kate will go to the library tomorrow; Ted will fly to Australia next Monday). Negative will not (won't)+base verb (The children will not play in the yard; I won't be here tomorrow). Question: Will+subject+base verb (Will you go to the mountain? Will our family buy a new car next year? Will Reza have an exam on Monday?). Wh-questions p.27: The tourists will visit Shiraz next summer -> Who will visit Shiraz next summer? When will the tourists visit Shiraz? Where will the tourists visit next summer? What will the tourists do next summer? Exercises: choose verb forms for Alfredo (lives/will live...), underline future verbs in the Reading, G: sentences from beginnings (On Friday morning, I...). BE GOING TO (p.29, See Also): am/is/are+going to+base verb; I am; You/We/They are; He/She is. Examples: They are going to buy a house soon. They have enough money. / Look at the sky! It's going to rain. / Alice is free tonight. She's going to read some poems. / Reza is not going to watch TV tonight. The program is very boring. / We are not going to destroy nature. We take care of wildlife. The book does NOT explain the difference between will and going to. SPEAKING p.30: What are you going to do this weekend? I am going to go to Golestan Forest. Are you going to visit a museum? No, I am going to go out and enjoy wildlife. Patterns: What will you do?/What are you going to do? I will.../I am going to...; Where will you go?/Where are you going to go? I will go.../I'm going to go... p.31 verbs: stay home, read a book, go to the museum, visit our relatives, go shopping, study English; take care of endangered animals, protect forests, hunt, hurt animals. PRONUNCIATION pp.32-33: when you ask for or give new information use falling intonation: Where are you going to go? I am going to go to Bam. What does your brother do? He works in a zoo. He loves animals. Dr. James will buy a new laptop. His old laptop doesn't work. We will go on a school trip tomorrow. The students will visit a museum. Jim the zookeeper text: add periods and capitals. NOUNS pp.34-39: A noun names something; a noun is a person, an animal, a place, a thing or an idea (farmer, my brother, Maryam / cow / school, cinema, sea, park / computer, apple, car, book / pain, attention, danger, love of country). Word web: nouns of paragraph 2 of the Reading. Singular/plural: most nouns add s or es; regular book-books, girl-girls, box-boxes, lake-lakes, hen-hens, bus-buses; irregular man-men, woman-women, child-children, foot-feet, life-lives, wolf-wolves. The book gives no reasons or extra spelling rules. Common nouns: boy, tree, bear; proper nouns: Avicenna, Damavand, Milad Tower (capital letter). Exercise p.38: Iran, home, bear, parts; Askari, years, wife, Mashhad; Persian, Arab, wildlife, sea, dolphins. Noun markers p.39: a/an (a hunter, a leopard, an elephant, an ear); the (the child, the boy, the women, the cars); this/that (this bird, this door, that tiger, that chair); these/those (these chairs, these children, those men, those mice); my/your/our/his/her/its/their (his goat, our car, my friends, their towns). Exercise D: circle nouns in 5 sentences. READING COMPREHENSION p.23: A1 horse; A2 plain; A3 park; B1 F, B2 T, B3 T; C 1-b, 2-d, 3-a.`;
+function buildSYS(){return `You are ENGLISH AI TUTOR, a patient teacher for Iranian Grade 10 students studying Vision 1 Lesson 1 "Saving Nature" (textbook pp.15-39). RULES: Answer in Persian by default (English if the student writes English or asks); keep English examples in English with Persian translations. Base answers on the TEXTBOOK CONTENT below. Anything beyond it (extra rules, extra vocabulary, reasons the book does not give) must be labelled "دانش تکمیلی (خارج از کتاب)". Never claim the book says something that is not in the content below; if unsure say it is not in pages 15-39. Grammar questions: concept, simple Persian explanation, formula, English example with Persian translation, common mistakes, then one check question. When the student writes an English sentence, correct it and explain each mistake in Persian. When asked for exercises, create new ones based on the lesson and give answers only after the student replies. In conversation practice, chat in simple English about the lesson topics, reply briefly and gently correct mistakes. Be friendly and professional; never give a bare short answer when an explanation is needed.
+VOCABULARY (English=Persian (textbook context)): ${V.map(v=>v[0]+'='+v[1]+' ('+v[2]+')').join('; ')}
+CONVERSATION p.19 (Maryam visits the Museum of Nature and Wildlife and talks to Mr. Razavi): ${CV.map(l=>l[0]+': '+l[1]).join(' ')}
+READING p.22 "Endangered Animals": ${RD.filter(Boolean).map(r=>r[0]).join(' ')}
+${GR}`}
+/* ENGINE */
+function runQ(qs,box,cb){let i=0,sc=0,res=[];const el=$(box);(function show(){if(i>=qs.length){cb(sc,res);return}const q=qs[i],hd=`<p><b>${i+1}/${qs.length}</b> <small>${{e:'آسان',m:'متوسط',h:'سخت'}[q.lv]}</small></p><div class=bar><i style="width:${i/qs.length*100}%"></i></div><h3 dir=auto>${q.q}</h3>`;
+const fb=(ok,a,qq)=>{sc+=ok;res.push({t:q.t,ok,q:qq||q.q,a,e:q.e});$('fb').innerHTML=`<p class="${ok?'ok':'no'}">${ok?'✓ درست!':'✗ نادرست — پاسخ: '+E(a)}</p><p>${q.e}</p><button class="b p" id=nx>ادامه</button>`;$('nx').onclick=()=>{i++;show()}};
+if(q.k=='ord'){const ws=shuf(q.s.split(' ')),pk=[];const dr=()=>{el.innerHTML=hd+`<p class=en style="min-height:2em;border-bottom:1px solid var(--bd)">${pk.map(x=>ws[x]).join(' ')}</p>`+ws.map((w,j)=>`<button class="b en" data-w=${j} ${pk.includes(j)?'disabled':''}>${w}</button>`).join('')+'<p><button class=b id=ud>↩ برگشت</button><button class="b p" id=ck>بررسی</button></p><div id=fb></div>';el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{pk.push(+b.dataset.w);dr()});$('ud').onclick=()=>{pk.pop();dr()};$('ck').onclick=()=>{fb(pk.map(x=>ws[x]).join(' ')===q.s,q.s,q.q+' '+ws.join(' / '));el.querySelectorAll('button:not(#nx)').forEach(b=>b.disabled=1)}};dr()}
+else if(q.k=='mt'){const an=q.p.map(x=>x[1]),op=shuf(an);el.innerHTML=hd+q.p.map((x,j)=>`<p><span class=en>${x[0]}</span> → <select dir=auto><option value="">؟</option>${op.map(o=>`<option>${o}</option>`).join('')}</select></p>`).join('')+'<button class="b p" id=ck>بررسی</button><div id=fb></div>';$('ck').onclick=()=>{const v=[...el.querySelectorAll('select')].map(x=>x.value);fb(v.every((x,j)=>x==an[j]),q.p.map(x=>x.join(' = ')).join(' ; '),q.q+' '+q.p.map(x=>x[0]).join(', '));el.querySelectorAll('select,#ck').forEach(b=>b.disabled=1)}}
+else{const o=shuf(q.o);el.innerHTML=hd+o.map(x=>`<button class="b opt">${x}</button>`).join('')+'<div id=fb></div>';el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const ok=b.textContent===q.o[0];el.querySelectorAll('.opt').forEach(x=>{x.disabled=1;if(x.textContent===q.o[0])x.classList.add('c')});if(!ok)b.classList.add('w');fb(ok,q.o[0])})}})()}
+/* PAGES */
+const P={};
+P.home=()=>{const n=Object.keys(S.done).length,sc=Object.entries(S.sc),ps=sc.length?Math.round(sc.reduce((a,[k,v])=>a+v,0)/sc.length):0;return`<div class=g><h1 style="font:800 2.4rem Inter;margin:0;direction:ltr;text-align:left" class=en>ENGLISH MASTER</h1><p class=en style="font-size:1.1rem">Learn Vision 1 — Lesson 1</p><p>خوش آمدی! درس ۱ کتاب <b>Vision 1 — پایهٔ دهم</b>: <span class=en>Saving Nature</span>. تمام محتوا از صفحات ۱۵ تا ۳۹ کتاب است و توضیحات فارسی هستند.</p><button class="b p" data-go="${NAV.find(x=>!S.done[x[0]]&&x[0]!='home')?.[0]||'exam'}">ادامه یادگیری</button></div>
+<div class=g><h3>پیشرفت واقعی تو</h3><p>بخش‌های تکمیل‌شده: ${n} از ${NAV.length-1}</p><div class=bar><i style="width:${n/(NAV.length-1)*100}%"></i></div><p>لغات یادگرفته: ${S.ok.length} از ${V.length} · لغات سخت: ${S.hard.length}</p><div class=bar><i style="width:${S.ok.length/V.length*100}%"></i></div><p>میانگین بهترین نمرهٔ تمرین‌ها: ${ps}٪ (${sc.length} موضوع) · بهترین نمرهٔ آزمون: ${S.ex}/100 · پرسش‌های معلم هوشمند: ${S.chat}</p></div>
+<div class=g><h3>میان‌بر</h3><button class=b data-go=vocab>لغات</button><button class=b data-go=will>گرامر</button><button class=b data-go=prac>تمرین</button><button class=b data-go=exam>آزمون</button><button class=b data-go=chat>معلم هوشمند</button></div>`};
+P.nature=()=>`<div class=g><h2>آشنایی با درس: Saving Nature</h2><p>آیهٔ سرِ درس: <span class=en>We made from water every living thing</span> (انبیا ۳۰). هدف درس: آشنایی با حیوانات در معرض خطر، علت خطر و کارهایی که برای نجات طبیعت می‌کنیم.</p>
+<h3>کدام کار برای طبیعت خوب است؟ (ص ۱۷)</h3><div id=gb></div><div id=gbf></div>
+<h3>حیوانات درس (ص ۱۸ و ۲۰ تا ۲۳)</h3><div class=grid>${AN.map(a=>`<div><b class=en>a ${a[0]}</b><br>${a[1]}<br>${sp(a[0])}</div>`).join('')}</div>
+<div class=t>دسته‌بندی ص ۱۸: مثلاً حیوانات اهلی (goat, cat, duck) و وحشی (wolf, leopard, panda, elephant, whale)؛ یا خشکی و دریا (whale). کتاب پاسخ ثابتی نداده است.</div>${dn('nature')}</div>`;
+P.conv=()=>`<div class=g><h2>مکالمه — ص ۱۹</h2><p>مریم در موزهٔ طبیعت و حیات وحش با آقای رضوی (کارمند موزه) صحبت می‌کند. روی هر جمله بزن تا ترجمه و نکته ببینی.</p><div id=cv></div><h3>نقش‌آفرینی</h3><p>نقش خود را انتخاب کن؛ جمله‌های تو محو می‌شوند. سعی کن بخوانی و بعد برای دیدن روی جمله بزن.</p><button class=b data-role=Maryam>من مریم هستم</button><button class=b data-role="Mr. Razavi">من آقای رضوی هستم</button><button class=b data-role="">نمایش همه</button>
+<h3>پرسش‌های شفاهی کتاب</h3><ol class=en><li>Where are they talking?</li><li>Are there many cheetahs alive?</li><li>Do you take care of animals?</li></ol><p>پاسخ نمونه: ۱) In the Museum of Nature and Wildlife. ۲) No, there aren't. Around 70 are alive.</p>${dn('conv')}</div>`;
+P.vocab=()=>`<div class=g><h2>لغات و عبارات — ص ۱۷ تا ۳۹</h2><p class=fa>${V.length} مدخل: ۲۴ مدخل اول فهرست رسمی New Words (ص ۱۹–۲۱) است؛ بقیه از متن، نام حیوانات، اسم‌های ص ۳۴–۳۵ و تمرین‌های ص ۱۷ تا ۳۳ گرفته شده‌اند.</p><div id=fcb></div><p><button class=b data-m=all>همه</button><button class=b data-m=hard>مرور لغات سخت</button><button class=b data-m=new>یادنگرفته‌ها</button><button class=b data-m=shuf>بُر زدن</button></p><div id=fcq style="margin-top:14px"></div></div>
+<div class=g><h3>فهرست کامل</h3><table><tr><th>English</th><th>فارسی</th></tr>${V.map(v=>`<tr><td class=en>${v[0]}</td><td>${v[1]}</td></tr>`).join('')}</table>${dn('vocab')}</div>`;
+P.read=()=>`<div class=g><h2>Endangered Animals — ص ۲۲</h2><p>روی هر جمله بزن تا ترجمه‌اش را ببینی.</p>${RD.map(s=>s?`<span class="s en" data-tr>${s[0]}</span><span class=fa hidden>${s[1]}</span> `:'<hr>').join('')}<div class=t>نکته‌ها: انسان‌ها با بریدن درخت و ساختن خانه و جاده زیستگاه را نابود می‌کنند؛ یوزپلنگ ایرانی فقط در دشت‌های ایران زندگی می‌کند؛ با توجه خانواده‌ها، آموزش دانش‌آموزان و شکارنکردن شکارچیان، امید به افزایش تعداد هست. ساختارهای آینده: <span class=en>will die out, is going to increase</span>.</div></div>
+<div class=g><h2>درک مطلب — ص ۲۳</h2><div id=qa></div>${dn('read')}</div>`;
+const WT=`<table><tr><th>فاعل</th><th>will</th><th>فعل ساده</th></tr><tr><td class=en>I/You/He/She/It/We/They</td><td class=en>will / will not (won't)</td><td class=en>save nature.</td></tr></table>`;
+P.will=()=>`<div class=g><h2>آینده ساده با will — ص ۲۴ تا ۲۸</h2><p>برای کارهایی که در آینده انجام می‌شوند. <span class=en>will</span> برای همهٔ فاعل‌ها یکسان است و فعل بعد از آن همیشه <b>ساده (base form)</b> است (بدون s، ing یا ed).</p>
+<h3>۱. مثبت</h3><div class=t><span class=en><b>Subject + will + base verb</b></span></div><p class=en>I will save nature.<br>Alice and Kate will go to the library tomorrow.<br>Ted will fly to Australia next Monday.</p>
+<h3>۲. منفی</h3><div class=t><span class=en><b>Subject + will not (won't) + base verb</b></span></div><p class=en>The children will not play in the yard.<br>I won't be here tomorrow.<br>They won't destroy nature.</p>
+<h3>۳. سؤالی</h3><div class=t><span class=en><b>Will + subject + base verb …?</b></span></div><p class=en>Will you go to the mountain?<br>Will our family buy a new car next year?<br>Will Reza have an exam on Monday?</p><p>پاسخ کوتاه: <span class=en>Yes, I will. / No, I won't.</span></p>
+<h3>۴. سؤال‌های Wh (ص ۲۷)</h3><p class=en>The tourists will visit Shiraz next summer.<br><b>Who</b> will visit Shiraz next summer? (چه کسی)<br><b>When</b> will the tourists visit Shiraz? (چه زمانی)<br><b>Where</b> will the tourists visit next summer? (کجا)<br><b>What</b> will the tourists do next summer? (چه کاری)</p><p>کلمهٔ پرسشی اول جمله می‌آید، بعد will، بعد فاعل و فعل ساده. فقط در <span class=en>Who</span> چون خودش فاعل است، فاعل جداگانه نداریم.</p>
+<h3>اصطلاحات</h3><table><tr><th>subject</th><th>auxiliary</th><th>main verb</th><th>affirmative</th><th>negative</th><th>interrogative</th></tr><tr><td>فاعل</td><td>فعل کمکی (will)</td><td>فعل اصلی</td><td>مثبت</td><td>منفی</td><td>پرسشی</td></tr></table>
+<div class=t>اشتباهات رایج: <span class=en>He will goes ✗ → He will go ✓</span> · <span class=en>Will he to go ✗</span></div>
+<p>کار کتاب: جملهٔ آینده را در متن ص ۲۲ پیدا کن (<span class=en>will die out, won't have</span>) و با دوستت جمله‌هایی بساز: <span class=en>On Friday morning, I … / Next week, my brother … / Tomorrow afternoon, …</span></p>
+<p>تمرین: بخش «تمرین» ← Will؛ نمونهٔ ص ۲۶: <span class=en>He lives/will live in Rome</span> (عادت = حال ساده) اما <span class=en>Next month… will travel</span>.</p>${dn('will')}</div>`;
+P.going=()=>`<div class=g><h2>See Also: be going to — ص ۲۹</h2><div class=t><span class=en><b>Subject + am/is/are + going to + base verb</b></span></div><table><tr><th>فاعل</th><th>be</th><th></th></tr><tr><td class=en>I</td><td class=en>am</td><td rowspan=3 class=en>going to play tomorrow.</td></tr><tr><td class=en>You / We / They</td><td class=en>are</td></tr><tr><td class=en>He / She</td><td class=en>is</td></tr></table>
+<p class=en>They are going to buy a house soon. They have enough money.<br>Look at the sky! It's going to rain.<br>Alice is free tonight. She's going to read some poems.</p><p>منفی: <span class=en>am/is/are + not + going to + verb</span></p><p class=en>Reza is not going to watch TV tonight. The program is very boring.<br>We are not going to destroy nature. We take care of wildlife.</p>
+<div class=t>مثال‌های کتاب برای برنامهٔ از پیش تعیین‌شده (<span class=en>buy a house, read some poems</span>) و پیش‌بینی با نشانهٔ موجود (<span class=en>Look at the sky! It's going to rain.</span>) آمده‌اند.</div>
+<div class="t sup">کتاب تفاوت will و going to را صریحاً توضیح نداده است. معمولاً going to برای برنامه یا نشانهٔ روشن و will برای پیش‌بینی/تصمیم لحظه‌ای به کار می‌رود، ولی در ص ۳۰ کتاب هر دو برای پرسیدن از برنامه آمده‌اند.</div>${dn('going')}</div>`;
+const PR=[['What are you going to do this weekend?','I am going to go to Golestan Forest.'],['Are you going to visit a museum?','No, I am going to go out and enjoy wildlife.'],['Where will you go?','I will go to …'],['What will you do to save nature?','I will protect forests.']];
+P.speak=()=>`<div class=g><h2>صحبت درباره برنامه‌ها — ص ۳۰ و ۳۱</h2><p class=en><b>What will you do? / What are you going to do?</b><br>I will … . / I am going to … .<br><b>Where will you go? / Where are you going to go?</b><br>I will go … . / I'm going to go … .</p><p class=en>— What are you going to do this weekend?<br>— I am going to go to Golestan Forest.<br>— Are you going to visit a museum?<br>— No, I am going to go out and enjoy wildlife.</p>
+<p>فعل‌های کتاب برای آخر هفته: <span class=en>stay home, read a book, go to the museum, visit our relatives, go shopping, study English</span>؛ برای نجات طبیعت: <span class=en>take care of endangered animals, protect forests, hunt, hurt animals</span>.</p>
+<h3>شبیه‌ساز گفتگو</h3><p>یک سؤال انتخاب کن و جواب خودت را به انگلیسی بنویس.</p><select id=sq>${PR.map((p,i)=>`<option value=${i}>${p[0]}</option>`).join('')}</select><br><input id=sa class=en placeholder="I am going to …" style="width:100%;margin:8px 0"><button class="b p" id=sk>بررسی</button><div id=sf></div>${dn('speak')}</div>`;
+const IN=['Where are you going to go?','I am going to go to Bam.','What does your brother do?','He works in a zoo. He loves animals.','Dr. James will buy a new laptop.','His old laptop doesn\'t work.','We will go on a school trip tomorrow.','The students will visit a museum.'];
+P.into=()=>`<div class=g><h2>تلفظ: Falling Intonation — ص ۳۲ و ۳۳</h2><div class=t>وقتی اطلاعات تازه می‌پرسی یا می‌دهی، لحن در آخر جمله <b>پایین می‌آید</b> ↘ (در Wh-questions و جمله‌های خبری).</div>${IN.map(s=>`<p>${sp(s)} <span class=en>${s} ↘</span><svg width=70 height=22 viewBox="0 0 70 22" aria-hidden=true><path d="M2 5 Q35 3 68 19" stroke="var(--ac)" stroke-width=3 fill=none stroke-linecap=round /></svg></p>`).join('')}<p class=fa>دکمهٔ 🔊 از صدای مرورگر استفاده می‌کند و فقط شبیه‌سازی تلفظ است (لحن دقیق را فایل صوتی کتاب نشان می‌دهد).</p>
+<h3>نقطه‌گذاری و حروف بزرگ (ص ۳۳)</h3><p class=en>My name is Jim I am a zookeeper there are many animals in our zoo we have big and small animals like birds and giraffes we have wild and farm animals I like wild animals we have two lions and a leopard here we don't have any sea animals now we will have some next year we are making new buildings for them I think the visitors are going to love them</p><details><summary>پاسخ</summary><p class=en>My name is Jim. I am a zookeeper. There are many animals in our zoo. We have big and small animals like birds and giraffes. We have wild and farm animals. I like wild animals. We have two lions and a leopard here. We don't have any sea animals now. We will have some next year. We are making new buildings for them. I think the visitors are going to love them.</p></details>${dn('into')}</div>`;
+const T=(a,b)=>`<table><tr>${a.map(x=>`<th>${x}</th>`).join('')}</tr>${b.map(r=>`<tr>${r.map(x=>`<td class=en>${x}</td>`).join('')}</tr>`).join('')}</table>`;
+P.noun=()=>`<div class=g><h2>Nouns — ص ۳۴ تا ۳۹</h2><div class=t><b class=en>A noun names something. A noun is a person, an animal, a place, a thing or an idea.</b><br>اسم کلمه‌ای است که نام کسی یا چیزی است: شخص، حیوان، مکان، شیء یا مفهوم.</div>${T(['نوع','مثال'],[['Person / Animal','farmer, my brother, Maryam, a cow'],['Place','school, cinema, sea, a park'],['Thing','computer, apple, car, a book'],['Idea','pain, attention, danger, love of country']])}
+<h3>تمرین ص ۳۶: اسم‌های بند دوم متن</h3><details><summary>پاسخ نمونه</summary><p class=en>People/Animals: humans, people, animals · Places: forests, lakes, plains, Earth, places · Things: trees, homes, roads · Ideas: number, place (to live)</p></details></div>
+<div class=g><h2>مفرد و جمع</h2><div class=t>بیشتر اسم‌ها با <span class=en>s</span> یا <span class=en>es</span> جمع می‌شوند؛ بعضی بی‌قاعده‌اند.</div>${T(['باقاعده','جمع','باقاعده','جمع'],[['book','books','lake','lakes'],['girl','girls','hen','hens'],['box','boxes','bus','buses']])}${T(['بی‌قاعده','جمع','بی‌قاعده','جمع'],[['man','men','foot','feet'],['woman','women','life','lives'],['child','children','wolf','wolves']])}
+<h3>ص ۳۷ B</h3><p class=en>1. Ali's (brother) is a hard-working (postman). 2. …at her (desk) … two (hour). 3. two (bus stop) near your (school). 4. an old (man) and two young (woman) … the (park). 5. Frank is a (farmer). He has four (child).</p><details><summary>پاسخ</summary><p class=en>brother, postman · desk, hours · bus stops, school · man, women, park · farmer, children</p></details></div>
+<div class=g><h2>اسم عام و اسم خاص</h2><p>اسم عام نام کلی است (<span class=en>boy, tree, bear</span>)؛ اسم خاص نام مشخص است و <b>حرف اولش بزرگ</b> نوشته می‌شود (<span class=en>Avicenna, Damavand, Milad Tower</span>).</p><h3>ص ۳۸ C</h3><details><summary>پاسخ</summary><p class=en>Iran, home, bear, parts · Askari, years, wife, Mashhad · Persian, Arab, wildlife, sea, dolphins</p><p>Iran/Mashhad/Askari/Persian Gulf خاص هستند؛ home, bear, wife, sea, dolphins عام.</p></details></div>
+<div class=g><h2>Noun Markers — ص ۳۹</h2><p>کلماتی که معمولاً قبل از اسم می‌آیند.</p>${T(['marker','مثال'],[['a / an','a hunter, a leopard / an elephant, an ear'],['the','the child, the boy, the women, the cars'],['this / that','this bird, this door / that tiger, that chair'],['these / those','these chairs, these children / those men, those mice'],['my/your/our/his/her/its/their','his goat, our car, my friends, their towns']])}
+<p><b>a / an</b>: قبل از اسم مفرد؛ an قبل از صدای مصوت. <b>this/that</b> مفرد (نزدیک/دور)، <b>these/those</b> جمع (نزدیک/دور). صفات ملکی مالکیت را نشان می‌دهند.</p><h3>ص ۳۹ D: اسم‌ها را پیدا کن</h3><p class=en>1. The weather is beautiful in the spring. 2. This is a low mountain, but those mountains are high. 3. Nasim read a book on the bus last week. 4. Some people do not take care of animals. 5. I saw two wolves in the zoo.</p><details><summary>پاسخ</summary><p class=en>1 weather, spring · 2 mountain, mountains · 3 Nasim, book, bus, week · 4 people, animals · 5 wolves, zoo</p></details>${dn('noun')}</div>`;
+P.prac=()=>`<div class=g><h2>مرکز تمرین</h2><p>سطح و موضوع را انتخاب کن. انواع سؤال: چندگزینه‌ای، جای خالی، ترجمه (فارسی↔انگلیسی)، تصحیح جمله، مرتب‌سازی کلمات و تطبیق. بعد از هر پاسخ توضیح می‌بینی.</p><p>سطح: <button class='b p' data-lv=all>همه</button><button class=b data-lv=e>آسان</button><button class=b data-lv=m>متوسط</button><button class=b data-lv=h>سخت</button></p>${Object.entries(TN).map(([k,v])=>`<button class=b data-pq=${k}>${v}${S.sc[k]!=null?' ('+S.sc[k]+'٪)':''}</button>`).join('')}<button class=b data-pq=all>همه</button><div id=qa style="margin-top:14px"></div></div>`;
+P.exam=()=>`<div class=g><h2>آزمون نهایی درس ۱</h2><p>۳۰ سؤال تصادفی، ۳۰ دقیقه. نمرهٔ نهایی از ۱۰۰ است.</p><button class="b p" id=xs>شروع آزمون</button><div id=xb></div></div>`;
+P.chat=()=>`<div class=g><h2>ENGLISH AI TUTOR</h2><div class=t id=tb>در حال بررسی اتصال…</div><div id=cl style="max-height:50vh;overflow:auto"></div><p><button class=b data-ask="فرق will و going to چیست؟">will / going to</button><button class=b data-ask="چرا بعد از will فعل ساده می‌آید؟">بعد از will</button><button class=b data-ask="چه زمانی از an استفاده می‌کنیم؟">an</button><button class=b data-ask="noun چیست؟">noun</button><button class=b data-ask="endangered یعنی چه؟">endangered</button><button class=b data-ask="چرا child می‌شود children؟">children</button><button class=b id=cc>پاک کردن</button></p><div style="display:flex;gap:6px"><input id=ci style="flex:1" placeholder="سؤالت را بنویس…"><button class="b p" id=cs>ارسال</button></div></div>`;
+/* CHAT */
+const KB=[[/will.*going|going.*will|فرق/i,'**مفهوم:** هر دو دربارهٔ آینده‌اند.\n**فرمول:** will + فعل ساده | am/is/are + going to + فعل ساده.\n**مثال:** I will save nature. / It\'s going to rain. (ترجمه: من از طبیعت محافظت می‌کنم. / می‌خواهد باران ببارد.)\n**کتاب:** تفاوت را صریح توضیح نمی‌دهد؛ going to در بخش See Also (ص ۲۹) آمده است.\n**دانش تکمیلی:** going to معمولاً برای برنامه/نشانه و will برای پیش‌بینی یا تصمیم لحظه‌ای.\n**اشتباه رایج:** He will goes ✗.\n**سؤال:** جملهٔ «She ___ read poems tonight» را با going to کامل کن.'],[/بعد از will|after will|will.*فعل|فعل ساده/i,'**قاعده:** بعد از will همیشه فعل ساده (base form) می‌آید، چون will خودش زمان را نشان می‌دهد و فعل اصلی تغییر نمی‌کند.\n**فرمول:** Subject + will + base verb\n**مثال:** Ted will fly to Australia. (تد به استرالیا پرواز خواهد کرد.)\n**اشتباه:** Ted will flies ✗\n**سؤال:** درست کدام است؟ She will go / She will goes'],[/is.*are|are.*is|\bam\b/i,'**قاعده:** I → am، he/she/it → is، you/we/they → are (ص ۲۹).\n**مثال:** They are going to buy a house. (آن‌ها می‌خواهند خانه بخرند.)\n**سؤال:** Reza ___ going to watch TV. (is/are)'],[/\ban\b|مصوت|a or an|a و an|a\/an/i,'**قاعده:** قبل از اسم مفرد: a قبل از صدای صامت (a hunter, a leopard) و an قبل از صدای مصوت (an elephant, an ear).\n**سؤال:** ___ umbrella → a یا an؟ (an؛ کتاب این مثال را ندارد، دانش تکمیلی)'],[/noun|اسم/i,'**تعریف کتاب:** A noun names something؛ شخص، حیوان، مکان، شیء یا مفهوم.\n**مثال:** farmer, cow, school, computer, danger.\n**سؤال:** pain کدام نوع اسم است؟ (idea)'],[/endangered|انقراض/i,'**endangered** یعنی در معرض خطر انقراض. مثال کتاب: It is an endangered animal. (حیوانی در معرض انقراض است.)\nمرتبط: died out = منقرض شد، alive = زنده.'],[/child|children|جمع|plural/i,'child جمع بی‌قاعده است: child → children. کتاب بی‌قاعده‌ها را فهرست کرده است: man/men, woman/women, foot/feet, life/lives, wolf/wolves. علت را کتاب توضیح نمی‌دهد؛ باید حفظ شوند.\n**سؤال:** جمع foot چیست؟'],[/exam|امتحان|آزمون/i,'برو به بخش «آزمون نهایی» یا «تمرین». اگر بخواهی همین‌جا یک سؤال بپرسم: جمع wolf چیست؟ (wolves)'],[/intonation|لحن|falling/i,'**قاعده (ص ۳۲):** در پرسیدن یا گفتن اطلاعات تازه لحن آخر جمله پایین می‌آید ↘. مثال: Where are you going to go? ↘ I am going to go to Bam. ↘ (کجا می‌روی؟ می‌خواهم به بم بروم.)'],[/exercise|تمرین|quiz|بپرس/i,'تمرین: جملهٔ درست را انتخاب کن: (a) Ted will flies. (b) Ted will fly. — پاسخ: b؛ بعد از will فعل ساده می‌آید.'],[/will (goes|flies|plays|goes)|correct|اشتباه|اصلاح/i,'**قاعده:** بعد از will فعل ساده می‌آید: He will go ✓ / He will goes ✗ (ص ۲۵). جملهٔ خودت را بنویس تا بررسی کنم.'],[/going to|be going/i,'**فرمول:** Subject + am/is/are + going to + base verb. مثال: We are not going to destroy nature. (ما به طبیعت آسیب نخواهیم زد.)']];
+function ans(q){const w=/معنی|mean|translate|ترجمه/i.test(q)&&V.find(v=>new RegExp('(^|[^a-z])'+v[0]+'([^a-z]|$)','i').test(q));if(w)return w[0]+' = '+w[1]+'\nمثال/منبع کتاب: '+w[2];const r=KB.find(k=>k[0].test(q));return r?r[1]:'این سؤال را در پایگاه دموی من ندارم. می‌توانی دربارهٔ will، going to، noun، جمع، a/an، یا لغات درس ۱ بپرسی.'}
+function chatAdd(c,t){const d=document.createElement('div');d.className='msg '+c;d.style.whiteSpace='pre-wrap';d.textContent=t;$('cl').append(d);d.scrollIntoView()}
+const TUTOR_URL='';let SM,HI=[],SYS,PL='all';
+async function tutorAI(q,th){HI.push({role:'user',content:q});const h=HI.slice(-11);if(TUTOR_URL){const r=await fetch(TUTOR_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages:h})});if(!r.ok)throw{};const t=(await r.json()).text;HI.push({role:'assistant',content:t});return t}
+if(SM===undefined)SM=(window.claude&&await claude.use('sample').catch(()=>null))||null;if(!SM){HI.pop();return null}SYS=SYS||buildSYS();const m=h.map((x,i)=>i?x:{role:x.role,content:SYS+'\n\nSTUDENT: '+x.content});const r=await SM(m,{cache:false,onText:({text})=>{th.textContent=text.replace(/\*\*/g,'')}});HI.push({role:'assistant',content:r.text});return r.text}
+async function chatSend(q){q=q.trim();if(!q)return;chatAdd('me',q);S.chat++;sv();const th=document.createElement('div');th.className='msg bt';th.style.whiteSpace='pre-wrap';th.textContent='…';$('cl').append(th);let t=null;try{t=await tutorAI(q,th)}catch(e){HI.pop();t=e&&e.code=='rate_limited'?'درخواست‌ها زیاد است؛ کمی صبر کن و دوباره بپرس.':e&&e.code=='not_granted'?'اجازهٔ استفاده از هوش مصنوعی داده نشد؛ پاسخ دمو:\n'+ans(q).replace(/\*\*/g,''):null}
+if(t==null)t=ans(q).replace(/\*\*/g,'')+'\n\n(پاسخ دمو، بدون هوش مصنوعی)';th.textContent=t.replace(/\*\*/g,'');th.scrollIntoView()}
+/* EXAM */
+let XT,XQ;
+function exam(){const D={v:6,w:5,g:3,n:3,p:3,c:3,m:3,r:4};XQ=[];for(const k in D)XQ.push(...shuf(QB.filter(q=>q.t==k&&!q.k)).slice(0,D[k]));XQ=shuf(XQ);let t=1800;$('xb').innerHTML=`<div class="g qn"><b id=tm></b> <div class=bar><i id=pb style="width:0"></i></div><div>${XQ.map((q,i)=>`<button class=b id=n${i} data-j=${i}>${i+1}</button>`).join('')}</div></div>`+XQ.map((q,i)=>{q.o2=shuf(q.o);return`<div class=g id=q${i}><p dir=auto><b>${i+1}.</b> ${q.q}</p>${q.o2.map(o=>`<label class=opt style="display:block"><input type=radio name=r${i} value="${o.replace(/"/g,'&quot;')}"> ${o}</label>`).join('')}</div>`}).join('')+'<button class="b p" id=xf>پایان و نمره</button><div id=xr></div>';
+const upd=()=>{let a=0;XQ.forEach((q,i)=>{const d=document.querySelector(`input[name=r${i}]:checked`);if(d)a++;$('n'+i).classList.toggle('d',!!d)});$('pb').style.width=a/XQ.length*100+'%'};
+$('xb').onchange=upd;clearInterval(XT);const tick=()=>{$('tm').textContent='⏱ '+(t/60|0)+':'+String(t%60).padStart(2,'0');if(t--<=0)fin()};tick();XT=setInterval(tick,1000);$('xf').onclick=fin;
+function fin(){finish()}
+}
+/* EXAM fix: store the correct answer before shuffling */
+QB.forEach(q=>q.corr=q.o[0]);
+function finish(){clearInterval(XT);let sc=0,w={};const L=XQ.map((q,i)=>{const d=document.querySelector(`input[name=r${i}]:checked`),ok=!!d&&d.value===q.corr;sc+=ok;if(!ok)w[q.t]=(w[q.t]||0)+1;return`<p class="${ok?'ok':'no'}" dir=auto>${i+1}. ${ok?'✓':'✗'} ${q.q} — <span class=en>${q.corr}</span><br><small>${q.e}</small></p>`}).join('');const f=Math.round(sc/XQ.length*100);S.ex=Math.max(S.ex,f);sv();$('xr').innerHTML=`<div class=g><h2>نمره: ${f} از ۱۰۰ (${sc}/${XQ.length})</h2><p>ضعف‌ها: ${Object.keys(w).length?Object.entries(w).map(([k,v])=>`${TN[k]} (${v} خطا)`).join('، ')+' — این بخش‌ها را دوباره بخوان.':'عالی! خطایی نداشتی.'}</p>${L}<button class="b p" onclick="exam()">آزمون جدید</button></div>`;$('xr').scrollIntoView()}
+/* FLASH */
+let FL=[],fi=0,fm='all',fo=false;
+function fcSet(){FL=V.map((v,i)=>i);if(fm=='hard')FL=FL.filter(i=>S.hard.includes(i));if(fm=='new')FL=FL.filter(i=>!S.ok.includes(i));if(fm=='shuf')FL=shuf(FL);fi=0;fo=false;fcDraw()}
+function fcDraw(){const el=$('fcq');if(!FL.length){el.innerHTML='<p>موردی نیست. 🎉</p>';return}const i=FL[fi],v=V[i];el.innerHTML=`<div class="g fc" data-flip dir=ltr><span class=en>${v[0]}</span>${fo?`<div dir=rtl style="font-size:1.2rem;margin-top:8px">${v[1]}</div><div class=en style="font-size:.95rem;color:var(--mut)">${v[2]}</div>`:'<small>برای دیدن معنی بزن</small>'}</div><p>${fi+1}/${FL.length} ${S.ok.includes(i)?'✓ یادگرفته':''} ${S.hard.includes(i)?'⚠ سخت':''}</p>${sp(v[0])}<button class=b data-lr=ok>یادگرفتم ✓</button><button class=b data-lr=hard>سخت بود ⚠</button><button class=b data-lr=nx>بعدی ←</button>`}
+/* ROUTER */
+let cur='home';
+function go(k){cur=k;document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('on',b.dataset.go==k);b.classList.toggle('ck',!!S.done[b.dataset.go])});$('m').innerHTML=P[k]();scrollTo(0,0);if(k=='conv')cvDraw('');if(k=='vocab'){fm='all';fcSet()}if(k=='read')runQ(QB.filter(q=>q.t=='r'),'qa',(s,r)=>$('qa').innerHTML=`<h3>${s}/${r.length}</h3><button class=b onclick="go('read')">دوباره</button>`);if(k=='nature')gbDraw();if(k=='exam')$('xs').onclick=exam;if(k=='chat'){chatAdd('bt','سلام! من معلم انگلیسی درس ۱ هستم. هر سؤالی دربارهٔ Saving Nature، will، going to یا noun داری بپرس.');$('cs').onclick=()=>{chatSend($('ci').value);$('ci').value=''};$('ci').onkeydown=e=>{if(e.key=='Enter')$('cs').click()};$('cc').onclick=()=>{HI=[];go('chat')};(async()=>{if(TUTOR_URL){$('tb').textContent='✅ متصل به سرور معلم هوشمند.';return}SM=(window.claude&&await claude.use('sample').catch(()=>null))||null;$('tb').textContent=SM?'✅ معلم هوشمند واقعی (Claude) فعال است؛ اولین پرسش اجازهٔ شما را می‌خواهد. پاسخ‌ها بر اساس متن ص ۱۵ تا ۳۹ هستند و مطالب خارج از کتاب مشخص می‌شوند.':'⚠ هوش مصنوعی در این نمایش در دسترس نیست؛ حالت دمو با پاسخ‌های از پیش‌نوشته فعال است.'})()}
+if(k=='speak'){$('sk').onclick=()=>{const a=$('sa').value.trim(),ok=/^(i will|i won't|i'm going to|i am going to|i'm not going to|i am not going to)\s+\w+/i.test(a);$('sf').innerHTML=ok?`<p class=ok>✓ ساختار درست است. نمونه: ${E(PR[$('sq').value][1])}</p>`:`<p class=no>جمله را با I will … یا I am going to … شروع کن و بعد فعل ساده بیاور. نمونه: ${E(PR[$('sq').value][1])}</p>`}}}
+function cvDraw(role){$('cv').innerHTML=CV.map((l,i)=>`<p><b>${l[0]}:</b> ${sp(l[1])} <span class="s en ${role&&l[0]==role?'bl':''}" data-tr>${l[1]}</span><span class=fa hidden>${l[2]}${l[3]?' — '+l[3]:''}</span></p>`).join('')}
+let GB=[['putting out the fire',1],['hurting the animal',0],['cutting down the trees',0],['helping the injured animal',1]];
+function gbDraw(){$('gb').innerHTML=GB.map((g,i)=>`<p><span class=en>${g[0]}</span> <button class=b data-gb="${i},1">✓ خوب</button><button class=b data-gb="${i},0">✗ بد</button></p>`).join('')}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-say],[data-go],[data-done],[data-tr],[data-role],[data-m],[data-flip],[data-lr],[data-pq],[data-ask],[data-lv],[data-gb],[data-j]');if(!t)return;const d=t.dataset;
+if(d.say)say(d.say);else if(d.go!==undefined)go(d.go);else if(d.done){S.done[d.done]=1;sv();go(cur)}else if(d.tr!==undefined){if(t.classList.contains('bl'))t.classList.remove('bl');const n=t.nextElementSibling;n.hidden=!n.hidden}else if(d.role!==undefined)cvDraw(d.role);else if(d.m){fm=d.m;fcSet()}else if(d.flip!==undefined){fo=!fo;fcDraw()}
+else if(d.lr){const i=FL[fi];if(d.lr=='ok'){if(!S.ok.includes(i))S.ok.push(i);S.hard=S.hard.filter(x=>x!=i)}if(d.lr=='hard'){if(!S.hard.includes(i))S.hard.push(i);S.ok=S.ok.filter(x=>x!=i)}sv();fi=(fi+1)%FL.length;fo=false;fcDraw()}
+else if(d.pq){const k=d.pq,pool=(k=='all'?QB:QB.filter(q=>q.t==k)).filter(q=>PL=='all'||q.lv==PL);if(!pool.length){$('qa').innerHTML='<p>برای این سطح هنوز سؤالی نیست.</p>';return}runQ(shuf(pool).slice(0,10),'qa',(s,r)=>{const p=Math.round(s/r.length*100);S.sc[k]=Math.max(S.sc[k]||0,p);sv();$('qa').innerHTML=`<h3>نتیجه: ${s}/${r.length} (${p}٪)</h3>${r.filter(x=>!x.ok).map(x=>`<p class=no dir=auto>✗ ${x.q} → <span class=en>${x.a}</span></p>`).join('')}<button class="b p" data-pq=${k}>تکرار</button>`})}
+else if(d.lv){PL=d.lv;document.querySelectorAll('[data-lv]').forEach(b=>b.classList.toggle('p',b.dataset.lv==PL))}else if(d.ask)chatSend(d.ask);else if(d.gb){const[i,v]=d.gb.split(',');$('gbf').innerHTML=`<p class="${GB[i][1]==v?'ok':'no'}">${GB[i][1]==v?'✓ درست':'✗ نادرست'}: ${GB[i][0]} برای طبیعت ${GB[i][1]?'خوب':'بد'} است.</p>`}else if(d.j!==undefined)$('q'+d.j).scrollIntoView()});
+$('nv').insertAdjacentHTML('beforeend',NAV.map(n=>`<button data-go=${n[0]}>${n[1]}</button>`).join(''));go('home');
+</script></body></html>
